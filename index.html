@@ -426,6 +426,16 @@ input:focus,textarea:focus{outline:3px solid rgba(138,102,54,.2);border-color:va
 @media(max-width:820px){#prava .chapters button:nth-child(n){display:block;font-size:14px;min-height:44px}.chapters{grid-template-columns:repeat(3,1fr)}.cost,#amounts{grid-template-columns:1fr}.stages button{flex:1;padding:9px 5px}.trust .wrap{font-size:14px}.bill{padding:20px}.wrap{min-width:0}.section{padding:30px 0}}
 @media print{body>*:not(main),main>*:not(#guide),#printGuide{display:none!important}#guide{display:block!important;padding:0}.acc{break-inside:avoid}.acc summary{padding:7px}.acc-body,.reply{padding:6px}.acc summary:after{display:none}}
 @media(min-width:621px) and (max-width:940px){.callbar{display:flex;position:fixed;bottom:0;left:0;right:0;background:#16262c;color:white;justify-content:space-around;z-index:110;padding:12px}body{padding-bottom:54px}} .bill button:disabled{opacity:.7;cursor:default}#amounts input[aria-invalid=true]{border:2px solid #9a3225}</style>
+<style>
+.cost-help{padding:clamp(28px,4vw,48px) 0;background:var(--paper)}
+.cost-help h2{font-size:clamp(27px,3.4vw,42px);line-height:1.13;text-wrap:balance;margin:0 0 14px}
+.cost-help p{margin:0;color:var(--lead-c);line-height:1.5}
+.cost-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0}
+.cost-options article{padding:clamp(18px,2vw,26px);border:1px solid var(--line);border-radius:var(--radius);background:var(--ivory)}
+.cost-options h3{font:700 clamp(21px,2vw,26px)/1.2 Georgia,serif;color:var(--ink);margin:0 0 9px}
+.cost-help .cost-note{border-left:4px solid var(--gold);padding:4px 0 4px 18px;font:700 clamp(19px,1.8vw,23px)/1.38 Georgia,serif;color:var(--ink)}
+@media(max-width:740px){.cost-options{grid-template-columns:1fr;gap:12px;margin:18px 0}}
+</style>
 </head>
 <body>
 <a class="skip" href="#top">Перейти к содержанию</a>
@@ -445,7 +455,16 @@ input:focus,textarea:focus{outline:3px solid rgba(138,102,54,.2);border-color:va
 <div class="hero-note"><span>Человек не должен</span> <span>оставаться один на один</span> <span>со своей проблемой.</span></div>
 </section>
 <section class="hero-leader-caption"><div class="wrap"><strong>Руководитель ВАСАЛ — Александр Владимирович Владимиров</strong></div></section>
-<div class="trust"><div class="wrap"><b>Первая консультация бесплатно</b><span>Лично с руководителем</span><span>Опыт юристов более 30 лет</span><span>Тула</span></div></div><section id="prava"><div class="wrap"><div class="eyebrow">Подключение газа · история семьи</div><h2>Что изменилось по дороге к вашему дому?</h2><p class="lead">Выберите знакомую ситуацию или листайте историю с начала.</p><div class="chapters" aria-label="Выберите эпизод"><button type="button" aria-pressed="false">Заявка</button><button type="button" aria-pressed="false">Срок</button><button type="button" aria-pressed="false">Проект</button><button type="button" aria-pressed="false">Датчики</button><button type="button" aria-pressed="false">Подряд</button><button type="button" aria-pressed="false">Цена</button><button type="button" aria-pressed="false">Документы</button><button type="button" aria-pressed="false">ВАСАЛ</button><button type="button" aria-pressed="false">Разбор</button><button type="button" aria-pressed="false">Претензия</button><button type="button" aria-pressed="false">Ответ</button><button type="button" aria-pressed="false">Суд</button><button type="button" aria-pressed="false">Решение</button><button type="button" aria-pressed="false">Дома</button></div>
+<div class="trust"><div class="wrap"><b>Первая консультация бесплатно</b><span>Лично с руководителем</span><span>Опыт юристов более 30 лет</span><span>Тула</span></div></div><section class="cost-help" aria-labelledby="cost-title"><div class="wrap">
+<h2 id="cost-title">Поможем избежать лишних расходов и вернуть необоснованно уплаченные деньги</h2>
+<p>Вы не обязаны быть юристом или специалистом в области газоснабжения. Профессиональные знания и опыт газовой организации не должны использоваться в ущерб вашим интересам.</p>
+<div class="cost-options">
+<article><h3>Если вы ещё не заплатили</h3><p>Поможем разобраться, за что вы действительно обязаны платить, и избежать необоснованных расходов.</p></article>
+<article><h3>Если вы уже заплатили</h3><p>Проверим законность предъявленных требований и при наличии правовых оснований поможем вернуть необоснованно уплаченные деньги.</p></article>
+</div>
+<p class="cost-note">Ваша подпись под договором и произведённая оплата ещё не означают, что ваши права не были нарушены.</p>
+</div></section>
+<section id="prava"><div class="wrap"><div class="eyebrow">Подключение газа · история семьи</div><h2>Что изменилось по дороге к вашему дому?</h2><p class="lead">Выберите знакомую ситуацию или листайте историю с начала.</p><div class="chapters" aria-label="Выберите эпизод"><button type="button" aria-pressed="false">Заявка</button><button type="button" aria-pressed="false">Срок</button><button type="button" aria-pressed="false">Проект</button><button type="button" aria-pressed="false">Датчики</button><button type="button" aria-pressed="false">Подряд</button><button type="button" aria-pressed="false">Цена</button><button type="button" aria-pressed="false">Документы</button><button type="button" aria-pressed="false">ВАСАЛ</button><button type="button" aria-pressed="false">Разбор</button><button type="button" aria-pressed="false">Претензия</button><button type="button" aria-pressed="false">Ответ</button><button type="button" aria-pressed="false">Суд</button><button type="button" aria-pressed="false">Решение</button><button type="button" aria-pressed="false">Дома</button></div>
 <div class="pageArt"><div class="paper"><img id="scene" width="900" height="600" alt=""></div>
 <div class="speech"><div aria-live="polite"><div class="eyebrow" id="counter"></div><small id="who1"></small><blockquote id="say1"></blockquote><small id="who2"></small><blockquote id="say2"></blockquote></div>
 <div class="turn"><button id="backScene">← Назад</button><button id="forwardScene">Далее →</button></div></div></div>
